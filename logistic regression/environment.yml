@@ -1,0 +1,19 @@
+name: 10701-hw2
+channels:
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - toolz
+  - matplotlib
+  - pandas
+  - pip
+  - pytorch
+  - pip:
+    - gradescope-utils==0.5.0
+    - regex
+    - transformers
+    - pyarrow
+    - fastparquet
+    - scikit-learn
